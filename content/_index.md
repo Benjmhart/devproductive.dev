@@ -27,3 +27,9 @@ coding agents on several machines at once. New posts are on the [blog](/blog/) a
 
 [GitHub](https://github.com/Benjmhart) · [Bluesky](https://bsky.app/profile/benjmhart.bsky.social) ·
 [X](https://x.com/dev_productive)
+
+## Company
+
+devproductive.dev is operated by 16325611 Canada Inc. (Corporation No. 1632561-1, incorporated under the Canada
+Business Corporations Act), Ben's company. See its
+[entry in the federal corporations registry](https://ised-isde.canada.ca/cc/lgcy/fdrlCrpDtls.html?corpId=16325611).
