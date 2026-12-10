@@ -84,6 +84,17 @@ Fincharm,
 Finnovate's white-label finance-education platform, a multi-tenant SaaS. I also built Shopify apps: a product
 recommender, and a live personal-shopper tool on Shopify and Facebook.
 
+## Governance, talks and writing
+
+- Member, Rust Foundation C/C++ porting working group (2026–).
+- Member, Intersect Technical Steering Committee (2024–25).
+- Co-chair, Intersect Core Infrastructure Roadmap Working Group (2024).
+- Co-chair, Cardano DeFi Alliance (2022–24).
+- Co-chair, Cardano Developer Experience Working Group (2022–23).
+- Guest, Radix Podcast (Sep 2023); interviews on the Cardano Forum (2022).
+- Articles on the MLabs blog (mlabs.city) on Keycloak upgrade failures and advisories, migrating OpenBao plugins,
+  and herdr-queues (2026).
+
 ## Contact
 
-[contact@devproductive.dev](mailto:contact@devproductive.dev) · [Resume (PDF)](/ben-hart-resume.pdf)
+[contact@devproductive.dev](mailto:contact@devproductive.dev) · [Full CV (PDF)](/ben-hart-resume.pdf)
