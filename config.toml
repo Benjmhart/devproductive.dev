@@ -1,6 +1,6 @@
 base_url = "https://devproductive.dev"
-title = "Ben Hart | Productive Developer"
-description = "I write about developer productivity on Linux: XMonad, terminal tools, and coding agents across machines."
+title = "Ben Hart"
+description = "How I work, the developer tools I use and write, and the things I'm building."
 compile_sass = false
 build_search_index = false
 generate_feeds = true

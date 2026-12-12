@@ -3,6 +3,6 @@
 {% block content %}
 <h1>{{ section.title }}</h1>
 {{ section.content | safe }}
-<ul class="posts">{% for p in section.pages %}<li><span class="meta">{{ p.date }}</span> <a href="{{ p.permalink }}">{{ p.title }}</a>{% if p.description %}<br><span class="meta">{{ p.description }}</span>{% endif %}</li>{% endfor %}</ul>
+<ul class="posts">{% for p in section.pages %}<li><a href="{{ p.permalink }}">{{ p.title }}</a><span class="meta">{{ p.date | date(format="%b %-d, %Y") }}</span>{% if p.description %}<span class="desc">{{ p.description }}</span>{% endif %}</li>{% endfor %}</ul>
 {% if not section.pages %}<p>Nothing yet.</p>{% endif %}
 {% endblock %}

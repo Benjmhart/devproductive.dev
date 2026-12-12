@@ -1,9 +1,9 @@
 +++
 title = "Work"
-description = "What I've built and run: payments and Cardano work in Haskell and PureScript, and engineering at MLabs."
+description = "What I've built and run: engineering at MLabs, Rust and Cardano work, payments, and full-stack JavaScript before that."
 +++
 
-I'm the CTO of [MLabs](https://mlabs.city), a Haskell and Rust consultancy. My side projects are on the
+I'm the CTO of [MLabs](https://mlabs.city), a Rust and Haskell consultancy. My side projects are on the
 [home page](/); this page is the day job.
 
 ## Career

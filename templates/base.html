@@ -20,19 +20,37 @@
 {% endif %}
 <link rel="alternate" type="application/atom+xml" title="{{ config.title }}" href="{{ get_url(path='atom.xml') }}">
 <style>
-:root { color-scheme: light dark; --fg:#1a1a1a; --bg:#fdfdfc; --muted:#666; --link:#0b57d0; --code:#f2f2f0; }
-@media (prefers-color-scheme: dark) { :root { --fg:#e6e6e6; --bg:#141414; --muted:#999; --link:#8ab4f8; --code:#222; } }
-body { max-width: 42rem; margin: 0 auto; padding: 2rem 1rem; font: 17px/1.6 system-ui, sans-serif; color: var(--fg); background: var(--bg); }
-a { color: var(--link); } header a { color: inherit; text-decoration: none; font-weight: 600; }
-header { display: flex; gap: 1rem; align-items: baseline; margin-bottom: 2rem; } header nav { margin-left: auto; display: flex; gap: 1rem; }
-pre, code { background: var(--code); border-radius: 4px; } pre { padding: .8rem; overflow-x: auto; } code { padding: .1rem .3rem; } pre code { padding: 0; }
-table { border-collapse: collapse; display: block; overflow-x: auto; margin: 1rem 0; } th, td { border: 1px solid var(--muted); padding: .35rem .6rem; text-align: left; vertical-align: top; }
-blockquote { margin-left: 0; padding-left: 1rem; border-left: 3px solid var(--muted); color: var(--muted); }
-.meta { color: var(--muted); font-size: .9rem; } ul.posts { list-style: none; padding: 0; } ul.posts li { margin: .4rem 0; }
+:root { color-scheme: light dark; --fg:#1c1b19; --bg:#faf9f6; --muted:#6b6862; --line:#e4e1da; --card:#ffffff; --accent:#c2410c; --link:#b3400b; --code:#f1efe9;
+  --mono: ui-monospace, "JetBrains Mono", "Iosevka", "SF Mono", Menlo, Consolas, monospace; }
+@media (prefers-color-scheme: dark) { :root { --fg:#e8e6e1; --bg:#151413; --muted:#9a968e; --line:#2c2a27; --card:#1c1b19; --accent:#fb923c; --link:#fdba74; --code:#23211f; } }
+* { box-sizing: border-box; }
+body { max-width: 46rem; margin: 0 auto; padding: 1.5rem 1.25rem 4rem; font: 17px/1.65 system-ui, -apple-system, "Segoe UI", sans-serif; color: var(--fg); background: var(--bg); }
+a { color: var(--link); text-underline-offset: .2em; text-decoration-thickness: 1px; } a:hover { color: var(--accent); }
+header { display: flex; flex-wrap: wrap; gap: .5rem 1.25rem; align-items: baseline; padding-bottom: 1rem; margin-bottom: 2.5rem; border-bottom: 1px solid var(--line); font-family: var(--mono); font-size: .9rem; }
+header .brand { color: var(--fg); text-decoration: none; font-weight: 700; } header .brand::before { content: "~/"; color: var(--accent); }
+header nav { margin-left: auto; display: flex; gap: 1.1rem; } header nav a { color: var(--muted); text-decoration: none; } header nav a:hover { color: var(--accent); }
+h1, h2, h3 { line-height: 1.25; letter-spacing: -.01em; } h1 { font-size: 2.1rem; margin: 0 0 .5rem; }
+h2 { font-size: 1.35rem; margin: 2.75rem 0 1rem; } h3 { font-size: .85rem; font-family: var(--mono); text-transform: uppercase; letter-spacing: .06em; color: var(--muted); margin: 1.75rem 0 .75rem; }
+.hero { margin-bottom: 1rem; } .hero h1 { font-size: 2.6rem; } .tagline { font-size: 1.2rem; color: var(--muted); margin: 0 0 1rem; }
+.cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(17rem, 1fr)); gap: .75rem; }
+.card { display: flex; flex-direction: column; gap: .3rem; padding: .9rem 1rem; background: var(--card); border: 1px solid var(--line); border-radius: 10px; color: var(--fg); text-decoration: none; transition: border-color .15s, transform .15s; }
+.card:hover { border-color: var(--accent); color: var(--fg); transform: translateY(-1px); }
+.card-name { font-family: var(--mono); font-weight: 700; font-size: .95rem; color: var(--accent); } .card-text { font-size: .92rem; color: var(--muted); line-height: 1.5; }
+.tag { font-size: .7rem; font-weight: 600; padding: .05rem .45rem; border-radius: 99px; border: 1px solid var(--line); color: var(--muted); vertical-align: .1em; margin-left: .3rem; }
+pre, code { font-family: var(--mono); font-size: .88em; background: var(--code); border-radius: 6px; } pre { padding: .9rem 1rem; overflow-x: auto; border: 1px solid var(--line); } code { padding: .1rem .35rem; } pre code { padding: 0; border: 0; }
+table { border-collapse: collapse; display: block; overflow-x: auto; margin: 1rem 0; } th, td { border: 1px solid var(--line); padding: .35rem .6rem; text-align: left; vertical-align: top; }
+blockquote { margin-left: 0; padding-left: 1rem; border-left: 3px solid var(--accent); color: var(--muted); }
+img { max-width: 100%; height: auto; border-radius: 8px; }
+.meta { color: var(--muted); font-size: .85rem; font-family: var(--mono); }
+ul.posts { list-style: none; padding: 0; margin: 0; } ul.posts li { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 1rem; padding: .55rem 0; border-bottom: 1px solid var(--line); }
+ul.posts li .desc { flex-basis: 100%; color: var(--muted); font-size: .92rem; }
+article h1 { margin-top: .25rem; }
+footer { margin-top: 4rem; padding-top: 1rem; border-top: 1px solid var(--line); color: var(--muted); font-size: .85rem; font-family: var(--mono); }
 </style>
 </head>
 <body>
-<header><a href="{{ get_url(path='/') }}">Ben Hart</a><nav><a href="{{ get_url(path='/blog/') }}">Blog</a><a href="{{ get_url(path='/work/') }}">Work</a><a href="https://github.com/Benjmhart">GitHub</a><a href="{{ get_url(path='atom.xml') }}">Feed</a></nav></header>
+<header><a class="brand" href="{{ get_url(path='/') }}">benhart</a><nav><a href="{{ get_url(path='/blog/') }}">Blog</a><a href="{{ get_url(path='/work/') }}">Work</a><a href="https://github.com/Benjmhart">GitHub</a><a href="{{ get_url(path='atom.xml') }}">Feed</a></nav></header>
 <main>{% block content %}{% endblock %}</main>
+<footer>© Ben Hart · <a href="{{ get_url(path='atom.xml') }}">Atom feed</a> · <a href="mailto:contact@devproductive.dev">contact@devproductive.dev</a></footer>
 </body>
 </html>

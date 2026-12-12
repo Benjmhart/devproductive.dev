@@ -1,7 +1,20 @@
 {% extends "base.html" %}
 {% block content %}
-{{ section.content | safe }}
+<section class="hero">
+<h1>Ben Hart</h1>
+<p class="tagline">My workflow, the developer tools I use and write, and the things I'm building.</p>
+{{ section.extra.intro | markdown | safe }}
+</section>
 {% set blog = get_section(path="blog/_index.md") %}
 {% if blog.pages %}<h2>Recent posts</h2>
-<ul class="posts">{% for p in blog.pages %}{% if loop.index <= 5 %}<li><span class="meta">{{ p.date }}</span> <a href="{{ p.permalink }}">{{ p.title }}</a></li>{% endif %}{% endfor %}</ul>{% endif %}
+<ul class="posts">{% for p in blog.pages %}{% if loop.index <= 5 %}<li><a href="{{ p.permalink }}">{{ p.title }}</a><span class="meta">{{ p.date | date(format="%b %-d, %Y") }}</span></li>{% endif %}{% endfor %}</ul>{% endif %}
+<h2>What I'm building</h2>
+{% for g in section.extra.groups %}
+<h3>{{ g.name }}</h3>
+{% if g.blurb %}{{ g.blurb | markdown | safe }}{% endif %}
+<div class="cards">{% for p in g.projects %}
+<a class="card" href="{{ p.url }}"><span class="card-name">{{ p.name }}{% if p.tag %} <span class="tag">{{ p.tag }}</span>{% endif %}</span><span class="card-text">{{ p.text }}</span></a>{% endfor %}
+</div>
+{% endfor %}
+{{ section.content | safe }}
 {% endblock %}
