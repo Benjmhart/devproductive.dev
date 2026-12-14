@@ -60,7 +60,8 @@ working group.
 
 ## Running engineering at MLabs
 
-I drove MLabs' org-wide move to Rust as its primary systems language. With our COO I implemented the ISO 27001
+I delivered client work in both Haskell and Rust, by what each client needed, and I write production Rust myself.
+With our COO I implemented the ISO 27001
 management system and got the firm ready for its audit, which meant getting developers to change how they worked.
 
 I wrote or introduced the standards our teams work from: a handbook, a review checklist, CI templates, Nix setups,
