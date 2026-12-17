@@ -1,7 +1,7 @@
 +++
 title = "Handoff and clear, instead of auto-compact"
 date = 2026-12-17
-draft = true
+draft = false
 description = "Why my long-running Claude Code agents write their own handoff and start fresh at 60% context, what goes in the handoff, and the small tool that does it for them."
 +++
 
