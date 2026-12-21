@@ -51,6 +51,6 @@ footer { margin-top: 4rem; padding-top: 1rem; border-top: 1px solid var(--line);
 <body>
 <header><a class="brand" href="{{ get_url(path='/') }}">benhart</a><nav><a href="{{ get_url(path='/blog/') }}">Blog</a><a href="{{ get_url(path='/work/') }}">Work</a><a href="https://github.com/Benjmhart">GitHub</a><a href="{{ get_url(path='atom.xml') }}">Feed</a></nav></header>
 <main>{% block content %}{% endblock %}</main>
-<footer>© Ben Hart · <a href="{{ get_url(path='atom.xml') }}">Atom feed</a> · <a href="mailto:contact@devproductive.dev">contact@devproductive.dev</a></footer>
+<footer>© Ben Hart · <a href="{{ get_url(path='atom.xml') }}">Atom feed</a> · <a href="mailto:contact@devproductive.dev">contact@devproductive.dev</a> · <a href="{{ get_url(path='/privacy/') }}">Privacy</a></footer>
 </body>
 </html>
