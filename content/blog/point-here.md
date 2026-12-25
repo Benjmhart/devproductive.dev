@@ -42,7 +42,7 @@ There's no "leave page?" dialog. That would block Claude's own navigation too.
 
 ## How it works
 
-It's one script, `point.js`, about 230 lines, with no dependencies. Nothing is installed in the browser and nothing is
+It's one script, `point.js`, about 280 lines, with no dependencies. Nothing is installed in the browser and nothing is
 sent anywhere. Claude runs it on the page with its JavaScript tool and passes the targets, by the text I can see (a
 button's words, a placeholder, an aria-label) or by CSS selector, in same-origin iframes too. It tells Claude what it
 found, so Claude can say when something wasn't there instead of pointing at nothing.
