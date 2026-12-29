@@ -17,7 +17,8 @@ snippets. Pick one and it presses the keys for you, and shows you which ones the
 - **1.0** came out on October 31.
 - **1.2** (November 19) added WezTerm, zellij, Konsole, niri, awesome and sxhkd.
 - **1.4** (November 23) added lazygit, qutebrowser, Openbox, GIMP, Inkscape and LibreOffice, among others.
-- **1.5** came out on December 7, and 1.5.5 on December 27.
+- **1.5** came out on December 7.
+- **1.6** (December 29) added Claude Code's own keys, with your `keybindings.json` on top.
 
 I wrote more about it in [its own post](@/blog/keybind-find.md).
 
